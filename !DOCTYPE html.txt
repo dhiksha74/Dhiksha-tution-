@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhiksha's Online Tuition</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin:0; padding:0; background: #f4f4f4; }
+        header { background: #8B0000; color: white; padding: 40px 20px; text-align: center; }
+        header h1 { margin: 0; font-size: 36px; }
+        header p { margin: 10px 0 0 0; font-size: 18px; }
+        nav { background: #b22222; text-align: center; padding: 10px 0; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; font-size: 16px; }
+        nav a:hover { text-decoration: underline; }
+        section { padding: 50px 20px; max-width: 800px; margin: 30px auto; background: white; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1);}
+        h2 { color: #8B0000; margin-bottom: 20px; }
+        ul { list-style-type: square; padding-left: 20px; }
+        input, textarea { width: 100%; padding: 10px; margin: 5px 0 15px 0; border: 1px solid #ccc; border-radius: 5px; }
+        button { background: #8B0000; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; }
+        button:hover { background: #b22222; }
+        footer { text-align: center; padding: 20px; background: #8B0000; color: white; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Dhiksha's Online Tuition</h1>
+    <p>Learn from home with expert guidance in Maths, Science, English, and Computer Science!</p>
+</header>
+
+<nav>
+    <a href="#about">About Me</a>
+    <a href="#courses">Courses</a>
+    <a href="#schedule">Schedule & Fees</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I am <strong>Dhiksha B.</strong> from Chennai. I am passionate about teaching and helping students excel academically. I teach subjects like Mathematics, Science, English, and Computer Science. My goal is to make learning simple, fun, and effective through online classes.</p>
+</section>
+
+<section id="courses">
+    <h2>Courses / Subjects</h2>
+    <ul>
+        <li>Mathematics (All levels – School & College)</li>
+        <li>Science (Physics, Chemistry, Biology)</li>
+        <li>English (Grammar, Writing, Reading)</li>
+        <li>Computer Science (Basics & Advanced concepts)</li>
+    </ul>
+</section>
+
+<section id="schedule">
+    <h2>Schedule & Fees</h2>
+    <p><strong>Class Timings:</strong> Monday to Saturday, 5:00 PM – 8:00 PM</p>
+    <p><strong>Fees:</strong> ₹2,500/month (for 12 classes)</p>
+    <p>Flexible timing can be arranged based on your convenience.</p>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+    <p>You can also reach me at: <strong>dhiksha.tuition@example.com</strong></p>
+</section>
+
+<footer>
+    <p>&copy; 2025 Dhiksha's Online Tuition. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
